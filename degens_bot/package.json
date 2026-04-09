@@ -13,7 +13,7 @@
   "author": "Degens Against Decency",
   "license": "MIT",
   "dependencies": {
-    "discord.js": "^14.14.1",
+    "discord.js": "^14.26.2",
     "dotenv": "^16.0.0"
   },
   "devDependencies": {
